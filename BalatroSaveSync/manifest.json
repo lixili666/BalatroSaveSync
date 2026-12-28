@@ -1,0 +1,13 @@
+{
+  "id": "BalatroSaveSync",
+  "name": "Balatro Save Sync",
+  "display_name": "小丑牌存档同步",
+  "author": ["BalatroSaveSync"],
+  "description": "Sync the current save slot and comfort-run-history across devices through a private GitHub repository, with incremental slot and comfort files, one-commit uploads, parallel Windows downloads, a no-change fast path, selectable backup retention, Windows async networking and iOS HTTPS.",
+  "prefix": "bss",
+  "version": "0.5.1",
+  "main_file": "main.lua",
+  "dependencies": ["Steamodded"],
+  "badge_colour": "2F6F9F",
+  "badge_text_colour": "FFFFFF"
+}

@@ -1,0 +1,9 @@
+# Sync data, tokens and local test output must never be committed.
+save_sync/
+tmp/
+*.local
+.env
+
+# Build artifacts are published as GitHub Release assets.
+dist/
+*.zip
